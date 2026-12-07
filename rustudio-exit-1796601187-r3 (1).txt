@@ -1,0 +1,10 @@
+=== Rustudio Android Process Exit Report (ApplicationExitInfo) ===
+Device: samsung SM-A075M (Android 16, SDK 36)
+TimestampMs: 1796601187075
+PID: 1639
+ReasonCode: 3
+Status: 0
+Importance: 100
+PSS_KB: 0
+RSS_KB: 2047668
+Description: 
